@@ -15,6 +15,7 @@ Mad Maps is the main product: buildings, plots, zoning plans and building permit
 - On the map now: 151,173 buildings, 100,738 plots, 8,365 zoning plans and 158,794 building permits in Espoo, Helsinki, Vantaa and Kauniainen ([coverage file](https://maps.mad3d.ai/kattavuus.json), 2026-11-06).
 - The assistant answers questions over this data. The model picks the facts and code does the arithmetic. An answer with a number that is not in the source facts is rejected before it reaches the user.
 - Built with TypeScript, MapLibre GL, PMTiles, Postgres and Vercel. The assistant runs on the Anthropic API and is also served over MCP.
+- **Physical AI training environment** (in active development): native 3D digital-twin simulation built on top of our built-environment world model for training and evaluating physical AI agents — [email for early access](mailto:veeti.hietasalo@gmail.com?subject=Mad%203D%20physical%20AI%20training%20environment).
 
 ## MadMDL: a local coding model
 
